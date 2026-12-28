@@ -1,5 +1,11 @@
 # Changes
 
+## 0.2.1 (unreleased)
+
+- Updated to Python 3.14 and the latest docker, PyYAML and tzdata packages
+  (tzdata brings this year's timezone and clock-change rules).
+- Updated the GitHub Actions that build and publish the image.
+
 ## 0.2.0 (2026-11-10)
 
 - Catches up after a reboot: containers with both a stop and a start time

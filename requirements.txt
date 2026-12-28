@@ -1,4 +1,4 @@
-docker==7.1.0
-PyYAML==6.0.2
+docker==7.2.0
+PyYAML==6.0.5
 # Timezone data, in case the base image no longer includes it.
-tzdata==2025.2
+tzdata==2026.6
