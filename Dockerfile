@@ -1,4 +1,4 @@
-FROM python:3.13-slim
+FROM python:3.14-slim
 LABEL org.opencontainers.image.source="https://github.com/p1zzm1ssile/controlarr" \
       org.opencontainers.image.description="Stop and start Docker containers at set times of day" \
       org.opencontainers.image.licenses="MIT"
